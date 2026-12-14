@@ -1,9 +1,5 @@
 # 🦉 devfetch
 
-![Go Version](https://shields.io)
-![License](https://shields.io)
-![Release](https://shields.io)
-
 Blazingly fast, customizable project & developer dashboard in your terminal written in Go
 ## Features
 
